@@ -1,7 +1,19 @@
-import type { NextConfig } from "next";
+// next.config.ts
 
-const nextConfig: NextConfig = {
-  /* config options here */
-};
+import type { NextConfig } from 'next'
 
-export default nextConfig;
+const config: NextConfig = {
+  // Tambahkan konfigurasi 'images' di sini
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'images.unsplash.com',
+        port: '',
+        pathname: '/**',
+      },
+    ],
+  },
+}
+
+export default config
